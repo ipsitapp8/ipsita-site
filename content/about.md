@@ -13,3 +13,5 @@ CUE and governance, risk and compliance (GRC) modelling, through the Gemara proj
 ## How I work
 
 I read what a project already says before changing it, reproduce a problem before reporting it, keep pull requests small, and say plainly what I have and have not verified. I also use AI tools for assistance, and I disclose it and check the results myself.
+
+[Resume (PDF)](./Ipsita_Priyadarsini_Panda_Resume.pdf)
